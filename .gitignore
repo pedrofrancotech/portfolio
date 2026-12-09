@@ -32,3 +32,6 @@ pnpm-debug.log*
 
 # vercel
 .vercel
+
+# Next.js generated agent rules
+/AGENTS.md
