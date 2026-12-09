@@ -241,18 +241,29 @@ export const projects = {
       id: "emporium",
       index: "01",
       title: "Emporium Movelaria",
-      kicker: "Web build · 2026",
+      kicker: "React rebuild · 2026",
       description:
-        "A warm, image-led website for a made-to-measure furniture studio in Londrina. The site is built around one path: see the work, understand the craft, start a conversation. Room-by-room projects lead into a WhatsApp quote flow that asks for the details the studio actually needs.",
+        "A full React rebuild of a made-to-measure furniture studio's site in Londrina. The rebuild keeps the showroom's warm, image-led character and adds a four-piece collection, the atelier story, a three-step process from first message to delivery, Google review highlights, and direct WhatsApp and email contact paths. Business details, products, and reviews live in a typed content layer.",
       features: [
-        "Single-page, image-led structure",
-        "WhatsApp quote flow with form validation",
-        "Responsive project gallery and reviews",
-        "Keyboard-friendly navigation",
-        "Reduced-motion support",
+        "React and TypeScript rebuild with a typed content layer",
+        "Responsive product collection with a snap-scroll carousel",
+        "Framer Motion reveals with reduced-motion support",
+        "WhatsApp-first contact flow and email form",
+        "Local SEO, structured data and Open Graph",
       ],
-      stack: ["HTML", "CSS", "JavaScript", "Local SEO"],
+      stack: [
+        "React 18",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS 3",
+        "Framer Motion",
+      ],
       links: [
+        {
+          label: "Live site",
+          href: "https://emporium-movelaria.vercel.app",
+          external: true,
+        },
         {
           label: "GitHub repository",
           href: "https://github.com/pedrofrancotech/emporium-movelaria",
@@ -260,8 +271,8 @@ export const projects = {
         },
       ],
       image: {
-        src: "/projects/emporium-movelaria.webp",
-        alt: "Emporium Movelaria website showing a warm wood kitchen and the heading 'Seu espaço. Sua essência.'",
+        src: "/projects/emporium-movelaria-2026.webp",
+        alt: "Emporium Movelaria home page with a full-bleed living room photograph and the headline 'Design que Abraça. Conforto que Permanece.'",
         width: 1600,
         height: 1000,
       },

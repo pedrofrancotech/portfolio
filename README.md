@@ -73,8 +73,8 @@ It feeds canonical URLs, Open Graph metadata, JSON-LD, `robots.txt`, and the sit
 ├── public/
 │   ├── og.png                      # 1200×630 social share card
 │   └── projects/
-│       ├── emporium-movelaria.webp # 1600×1000 project preview
-│       └── folio-2026.webp         # 1600×1000 self-project preview
+│       ├── emporium-movelaria-2026.webp  # 1600×1000 project preview
+│       └── folio-2026.webp               # 1600×1000 self-project preview
 ├── src/
 │   ├── app/
 │   │   ├── globals.css             # Tokens, layout, components, motion, print
@@ -120,7 +120,7 @@ The content was assembled from Pedro's résumé and public GitHub profile in **D
 - [ ] **Employer names, dates, and references** for the support role. The experience section currently says they are available on request.
 - [ ] **Education institution and graduation year.** The degree is listed as Software Engineering; the formal details are intentionally unstated.
 - [ ] **Certifications.** None are displayed because none were verified. Add real entries to `education.certifications` if available.
-- [ ] **Live URL for Emporium Movelaria.** No public deployment was verified, so the project links to its GitHub repository only.
+- [ ] **Emporium Movelaria domain.** The project links to the working Vercel deployment (`emporium-movelaria.vercel.app`); update the link when the custom domain is live.
 - [ ] **Public repository for this portfolio.** The self-project card links to Pedro's GitHub profile rather than implying a repository that does not exist.
 - [ ] **Final domain.** Set `NEXT_PUBLIC_SITE_URL` in `.env.local` and in the Vercel project settings.
 - [ ] **Regenerate the OG image** if the positioning or palette changes materially (`public/og.png`, 1200×630).
